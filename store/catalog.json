@@ -1,7 +1,71 @@
 {
   "version": 1,
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-22",
   "items": [
+    {
+      "id": "official-chain-bracelet-001",
+      "title": "鎖編みのブレスレット",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-chain-bracelet-001.png",
+      "bundleUrl": "bundles/official-chain-bracelet-001.amikko",
+      "tags": [
+        "かぎ針",
+        "アクセサリー"
+      ],
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "official-dc-mat-001",
+      "title": "長編みのミニマット",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-dc-mat-001.png",
+      "bundleUrl": "bundles/official-dc-mat-001.amikko",
+      "tags": [
+        "かぎ針",
+        "マット"
+      ],
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "official-garter-coaster-001",
+      "title": "表編みのコースター",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-garter-coaster-001.png",
+      "bundleUrl": "bundles/official-garter-coaster-001.amikko",
+      "tags": [
+        "棒針",
+        "コースター"
+      ],
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "official-garter-headband-001",
+      "title": "ガーターヘアバンド",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-garter-headband-001.png",
+      "bundleUrl": "bundles/official-garter-headband-001.amikko",
+      "tags": [
+        "棒針",
+        "ヘアバンド"
+      ],
+      "publishedAt": "2026-12-22"
+    },
     {
       "id": "official-garter-scarf-001",
       "title": "かんたんガーターマフラー",

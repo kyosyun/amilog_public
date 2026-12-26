@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-26",
   "items": [
     {
       "id": "official-chain-bracelet-001",
@@ -81,6 +81,23 @@
         "マフラー"
       ],
       "publishedAt": "2026-08-12"
+    },
+    {
+      "id": "official-hot-water-bottle-cover-001",
+      "title": "棒針で編む湯たんぽカバー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-hot-water-bottle-cover-001.png",
+      "bundleUrl": "bundles/official-hot-water-bottle-cover-001.amikko",
+      "tags": [
+        "棒針",
+        "輪編み",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-26"
     },
     {
       "id": "official-rib-wristwarmer-001",

@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "items": [
+    {
+      "id": "official-balaclava-001",
+      "title": "棒針で編むバラクラバ（目出し帽）",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "中級",
+      "price": 0,
+      "coverUrl": "covers/official-balaclava-001.png",
+      "bundleUrl": "bundles/official-balaclava-001.amikko",
+      "tags": [
+        "棒針",
+        "輪編み",
+        "帽子",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-bath-mitt-001",
+      "title": "コットンで編むバスミット",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-bath-mitt-001.png",
+      "bundleUrl": "bundles/official-bath-mitt-001.amikko",
+      "tags": [
+        "棒針",
+        "コットン",
+        "バス・キッチン"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-cat-ear-hat-001",
+      "title": "とじるだけのねこ耳ニット帽",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-cat-ear-hat-001.png",
+      "bundleUrl": "bundles/official-cat-ear-hat-001.amikko",
+      "tags": [
+        "棒針",
+        "帽子",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
     {
       "id": "official-chain-bracelet-001",
       "title": "鎖編みのブレスレット",
@@ -33,6 +85,23 @@
         "マット"
       ],
       "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "official-eyelet-stripe-scarf-001",
+      "title": "穴あき縞のガーターマフラー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-eyelet-stripe-scarf-001.png",
+      "bundleUrl": "bundles/official-eyelet-stripe-scarf-001.amikko",
+      "tags": [
+        "棒針",
+        "マフラー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "official-garter-coaster-001",
@@ -100,6 +169,24 @@
       "publishedAt": "2026-12-26"
     },
     {
+      "id": "official-rib-beanie-001",
+      "title": "輪編みのリブニット帽",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-rib-beanie-001.png",
+      "bundleUrl": "bundles/official-rib-beanie-001.amikko",
+      "tags": [
+        "棒針",
+        "輪編み",
+        "帽子",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-rib-wristwarmer-001",
       "title": "一目ゴム編みリストウォーマー",
       "author": "amilog公式",
@@ -132,6 +219,23 @@
       "publishedAt": "2026-08-12"
     },
     {
+      "id": "official-sc-scarf-001",
+      "title": "細編みだけのかぎ針マフラー",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-sc-scarf-001.png",
+      "bundleUrl": "bundles/official-sc-scarf-001.amikko",
+      "tags": [
+        "かぎ針",
+        "マフラー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-tawashi-square-001",
       "title": "しかくのエコたわし",
       "author": "amilog公式",
@@ -146,6 +250,42 @@
         "エコたわし"
       ],
       "publishedAt": "2026-08-12"
+    },
+    {
+      "id": "official-thumbhole-wristwarmer-001",
+      "title": "輪編みのリストウォーマー（親指穴つき）",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-thumbhole-wristwarmer-001.png",
+      "bundleUrl": "bundles/official-thumbhole-wristwarmer-001.amikko",
+      "tags": [
+        "棒針",
+        "輪編み",
+        "リストウォーマー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-tube-bed-socks-001",
+      "title": "かかとなしのおやすみソックス",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "中級",
+      "price": 0,
+      "coverUrl": "covers/official-tube-bed-socks-001.png",
+      "bundleUrl": "bundles/official-tube-bed-socks-001.amikko",
+      "tags": [
+        "棒針",
+        "輪編み",
+        "靴下",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "subibi-heart-charm-001",

@@ -3,6 +3,58 @@
   "updatedAt": "2026-12-27",
   "items": [
     {
+      "id": "official-baby-booties-001",
+      "title": "ベビーシューズ",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "中級",
+      "price": 0,
+      "coverUrl": "covers/official-baby-booties-001.png",
+      "bundleUrl": "bundles/official-baby-booties-001.amikko",
+      "tags": [
+        "棒針",
+        "ベビー",
+        "靴下"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-baby-hat-001",
+      "title": "ベビー帽子",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-baby-hat-001.png",
+      "bundleUrl": "bundles/official-baby-hat-001.amikko",
+      "tags": [
+        "棒針",
+        "帽子",
+        "ベビー"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-baby-mitten-001",
+      "title": "ベビーミトン",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-baby-mitten-001.png",
+      "bundleUrl": "bundles/official-baby-mitten-001.amikko",
+      "tags": [
+        "棒針",
+        "ベビー",
+        "ミトン",
+        "手袋"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-balaclava-001",
       "title": "棒針で編むバラクラバ（目出し帽）",
       "author": "amilog公式",
@@ -34,6 +86,75 @@
         "棒針",
         "コットン",
         "バス・キッチン"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-bias-scarf-001",
+      "title": "斜めじまのガーターマフラー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-bias-scarf-001.png",
+      "bundleUrl": "bundles/official-bias-scarf-001.amikko",
+      "tags": [
+        "棒針",
+        "マフラー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-block-hat-001",
+      "title": "ブロック模様のニット帽",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-block-hat-001.png",
+      "bundleUrl": "bundles/official-block-hat-001.amikko",
+      "tags": [
+        "棒針",
+        "帽子",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-block-scarf-001",
+      "title": "ブロック模様のマフラー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-block-scarf-001.png",
+      "bundleUrl": "bundles/official-block-scarf-001.amikko",
+      "tags": [
+        "棒針",
+        "マフラー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-cable-scarf-001",
+      "title": "なわ編みのマフラー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "中級",
+      "price": 0,
+      "coverUrl": "covers/official-cable-scarf-001.png",
+      "bundleUrl": "bundles/official-cable-scarf-001.amikko",
+      "tags": [
+        "棒針",
+        "マフラー",
+        "なわ編み",
+        "冬小物"
       ],
       "publishedAt": "2026-12-27"
     },
@@ -104,6 +225,41 @@
       "publishedAt": "2026-12-27"
     },
     {
+      "id": "official-flower-coaster-001",
+      "title": "お花のコースター",
+      "author": "amilog公式",
+      "craft": "hook",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-flower-coaster-001.png",
+      "bundleUrl": "bundles/official-flower-coaster-001.amikko",
+      "tags": [
+        "かぎ針",
+        "コースター",
+        "モチーフ",
+        "花"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-fluffy-crochet-scarf-001",
+      "title": "ふっくら模様のかぎ針マフラー",
+      "author": "amilog公式",
+      "craft": "hook",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-fluffy-crochet-scarf-001.png",
+      "bundleUrl": "bundles/official-fluffy-crochet-scarf-001.amikko",
+      "tags": [
+        "かぎ針",
+        "マフラー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-garter-coaster-001",
       "title": "表編みのコースター",
       "author": "amilog公式",
@@ -150,6 +306,23 @@
         "マフラー"
       ],
       "publishedAt": "2026-08-12"
+    },
+    {
+      "id": "official-granny-square-001",
+      "title": "グラニースクエアのモチーフ",
+      "author": "amilog公式",
+      "craft": "hook",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-granny-square-001.png",
+      "bundleUrl": "bundles/official-granny-square-001.amikko",
+      "tags": [
+        "かぎ針",
+        "モチーフ",
+        "コースター"
+      ],
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "official-hot-water-bottle-cover-001",
@@ -203,6 +376,24 @@
       "publishedAt": "2026-08-12"
     },
     {
+      "id": "official-ripple-blanket-001",
+      "title": "ジグザグ模様のひざ掛け",
+      "author": "amilog公式",
+      "craft": "hook",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-ripple-blanket-001.png",
+      "bundleUrl": "bundles/official-ripple-blanket-001.amikko",
+      "tags": [
+        "かぎ針",
+        "ひざ掛け",
+        "ブランケット",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-round-coaster-001",
       "title": "まんまるコースター",
       "author": "amilog公式",
@@ -231,6 +422,23 @@
       "tags": [
         "かぎ針",
         "マフラー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-straight-garter-hat-001",
+      "title": "まっすぐ編むだけのニット帽",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-straight-garter-hat-001.png",
+      "bundleUrl": "bundles/official-straight-garter-hat-001.amikko",
+      "tags": [
+        "棒針",
+        "帽子",
         "冬小物"
       ],
       "publishedAt": "2026-12-27"
@@ -283,6 +491,58 @@
         "棒針",
         "輪編み",
         "靴下",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-two-needle-mitten-001",
+      "title": "2本針で編むかんたんミトン",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "中級",
+      "price": 0,
+      "coverUrl": "covers/official-two-needle-mitten-001.png",
+      "bundleUrl": "bundles/official-two-needle-mitten-001.amikko",
+      "tags": [
+        "棒針",
+        "ミトン",
+        "手袋",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-two-tone-hat-001",
+      "title": "2色のニット帽",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-two-tone-hat-001.png",
+      "bundleUrl": "bundles/official-two-tone-hat-001.amikko",
+      "tags": [
+        "棒針",
+        "帽子",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-two-tone-scarf-001",
+      "title": "2色ブロックのマフラー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-two-tone-scarf-001.png",
+      "bundleUrl": "bundles/official-two-tone-scarf-001.amikko",
+      "tags": [
+        "棒針",
+        "マフラー",
         "冬小物"
       ],
       "publishedAt": "2026-12-27"

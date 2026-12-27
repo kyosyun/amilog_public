@@ -193,6 +193,26 @@
       "publishedAt": "2026-12-27"
     },
     {
+      "id": "official-cable-hat-001",
+      "title": "なわ編みのニット帽",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "中級",
+      "price": 0,
+      "coverUrl": "covers/official-cable-hat-001.png",
+      "bundleUrl": "bundles/official-cable-hat-001.amikko",
+      "tags": [
+        "棒針",
+        "帽子",
+        "ニット帽",
+        "なわ編み",
+        "輪編み",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-cable-headband-001",
       "title": "なわ編みのヘアバンド",
       "author": "amilog公式",
@@ -262,6 +282,24 @@
       "publishedAt": "2026-12-22"
     },
     {
+      "id": "official-chair-socks-001",
+      "title": "細編みの椅子脚カバー",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-chair-socks-001.png",
+      "bundleUrl": "bundles/official-chair-socks-001.amikko",
+      "tags": [
+        "かぎ針",
+        "椅子脚カバー",
+        "インテリア",
+        "小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-chunky-socks-001",
       "title": "並太で編むざっくり靴下",
       "author": "amilog公式",
@@ -276,6 +314,25 @@
         "靴下",
         "輪編み",
         "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-crochet-baby-blanket-001",
+      "title": "中長編みのやさしいおくるみ",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-crochet-baby-blanket-001.png",
+      "bundleUrl": "bundles/official-crochet-baby-blanket-001.amikko",
+      "tags": [
+        "かぎ針",
+        "ベビー",
+        "ブランケット",
+        "おくるみ",
+        "出産祝い"
       ],
       "publishedAt": "2026-12-27"
     },
@@ -329,6 +386,59 @@
         "かぎ針",
         "帽子",
         "ベレー帽",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-crochet-headband-001",
+      "title": "うね編みのリボンヘアバンド",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-crochet-headband-001.png",
+      "bundleUrl": "bundles/official-crochet-headband-001.amikko",
+      "tags": [
+        "かぎ針",
+        "ヘアバンド",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-crochet-slippers-001",
+      "title": "細編みのルームシューズ",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "中級",
+      "price": 0,
+      "coverUrl": "covers/official-crochet-slippers-001.png",
+      "bundleUrl": "bundles/official-crochet-slippers-001.amikko",
+      "tags": [
+        "かぎ針",
+        "ルームシューズ",
+        "靴下",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-crochet-snood-001",
+      "title": "長編みだけのかぎ針スヌード",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-crochet-snood-001.png",
+      "bundleUrl": "bundles/official-crochet-snood-001.amikko",
+      "tags": [
+        "かぎ針",
+        "スヌード",
+        "首まわり",
         "冬小物"
       ],
       "publishedAt": "2026-12-27"
@@ -417,6 +527,43 @@
         "棒針",
         "マフラー",
         "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-filet-runner-001",
+      "title": "方眼編みのテーブルランナー",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-filet-runner-001.png",
+      "bundleUrl": "bundles/official-filet-runner-001.amikko",
+      "tags": [
+        "かぎ針",
+        "テーブルランナー",
+        "方眼編み",
+        "インテリア"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-flower-bookmark-001",
+      "title": "お花のしおり",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-flower-bookmark-001.png",
+      "bundleUrl": "bundles/official-flower-bookmark-001.amikko",
+      "tags": [
+        "かぎ針",
+        "しおり",
+        "花",
+        "レース",
+        "小物"
       ],
       "publishedAt": "2026-12-27"
     },
@@ -542,6 +689,24 @@
       "publishedAt": "2026-12-22"
     },
     {
+      "id": "official-garter-poncho-001",
+      "title": "四角を2枚編むだけのポンチョ",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-garter-poncho-001.png",
+      "bundleUrl": "bundles/official-garter-poncho-001.amikko",
+      "tags": [
+        "棒針",
+        "ポンチョ",
+        "ガーター編み",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-garter-scarf-001",
       "title": "かんたんガーターマフラー",
       "author": "amilog公式",
@@ -572,6 +737,24 @@
         "ルームシューズ",
         "靴下",
         "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-garter-tote-001",
+      "title": "ガーター編みのミニトート",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-garter-tote-001.png",
+      "bundleUrl": "bundles/official-garter-tote-001.amikko",
+      "tags": [
+        "棒針",
+        "バッグ",
+        "ガーター編み",
+        "小物"
       ],
       "publishedAt": "2026-12-27"
     },
@@ -629,6 +812,24 @@
       "publishedAt": "2026-12-27"
     },
     {
+      "id": "official-granny-cushion-001",
+      "title": "大きなグラニースクエアのクッションカバー",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-granny-cushion-001.png",
+      "bundleUrl": "bundles/official-granny-cushion-001.amikko",
+      "tags": [
+        "かぎ針",
+        "クッション",
+        "グラニースクエア",
+        "インテリア"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-granny-square-001",
       "title": "グラニースクエアのモチーフ",
       "author": "amilog公式",
@@ -659,6 +860,24 @@
         "かぎ針",
         "マフラー",
         "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-heart-motif-001",
+      "title": "2段で編めるハートのモチーフ",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-heart-motif-001.png",
+      "bundleUrl": "bundles/official-heart-motif-001.amikko",
+      "tags": [
+        "かぎ針",
+        "モチーフ",
+        "ハート",
+        "小物"
       ],
       "publishedAt": "2026-12-27"
     },
@@ -786,6 +1005,42 @@
       "publishedAt": "2026-12-27"
     },
     {
+      "id": "official-mug-cozy-001",
+      "title": "棒針のマグカップカバー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-mug-cozy-001.png",
+      "bundleUrl": "bundles/official-mug-cozy-001.amikko",
+      "tags": [
+        "棒針",
+        "マグカップカバー",
+        "キッチン",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-net-bag-001",
+      "title": "かぎ針のネットバッグ",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-net-bag-001.png",
+      "bundleUrl": "bundles/official-net-bag-001.amikko",
+      "tags": [
+        "かぎ針",
+        "バッグ",
+        "ネット編み",
+        "エコバッグ"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-patchwork-blanket-001",
       "title": "四角つなぎのひざ掛け",
       "author": "amilog公式",
@@ -804,6 +1059,24 @@
       "publishedAt": "2026-12-27"
     },
     {
+      "id": "official-pen-stand-001",
+      "title": "細編みのペン立て",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-pen-stand-001.png",
+      "bundleUrl": "bundles/official-pen-stand-001.amikko",
+      "tags": [
+        "かぎ針",
+        "ペン立て",
+        "小物入れ",
+        "インテリア"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-phone-pouch-001",
       "title": "細編みのスマホポーチ",
       "author": "amilog公式",
@@ -817,6 +1090,25 @@
         "かぎ針",
         "ポーチ",
         "小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-pixie-bonnet-001",
+      "title": "まっすぐ編むとんがりボンネット",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-pixie-bonnet-001.png",
+      "bundleUrl": "bundles/official-pixie-bonnet-001.amikko",
+      "tags": [
+        "棒針",
+        "ボンネット",
+        "帽子",
+        "ガーター編み",
+        "冬小物"
       ],
       "publishedAt": "2026-12-27"
     },
@@ -839,6 +1131,25 @@
       "publishedAt": "2026-12-27"
     },
     {
+      "id": "official-rectangle-shrug-001",
+      "title": "まっすぐ編むボレロ（マーガレット）",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-rectangle-shrug-001.png",
+      "bundleUrl": "bundles/official-rectangle-shrug-001.amikko",
+      "tags": [
+        "棒針",
+        "ボレロ",
+        "マーガレット",
+        "ガーター編み",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-rib-beanie-001",
       "title": "輪編みのリブニット帽",
       "author": "amilog公式",
@@ -852,6 +1163,25 @@
         "棒針",
         "輪編み",
         "帽子",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-rib-haramaki-001",
+      "title": "2目ゴム編みの腹巻き",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-rib-haramaki-001.png",
+      "bundleUrl": "bundles/official-rib-haramaki-001.amikko",
+      "tags": [
+        "棒針",
+        "腹巻き",
+        "ゴム編み",
+        "輪編み",
         "冬小物"
       ],
       "publishedAt": "2026-12-27"
@@ -996,6 +1326,24 @@
       "publishedAt": "2026-12-27"
     },
     {
+      "id": "official-sc-potholder-001",
+      "title": "細編みの四角い鍋つかみ",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "入門",
+      "price": 0,
+      "coverUrl": "covers/official-sc-potholder-001.png",
+      "bundleUrl": "bundles/official-sc-potholder-001.amikko",
+      "tags": [
+        "かぎ針",
+        "鍋つかみ",
+        "キッチン",
+        "コットン"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
       "id": "official-sc-scarf-001",
       "title": "細編みだけのかぎ針マフラー",
       "author": "amilog公式",
@@ -1008,6 +1356,24 @@
       "tags": [
         "かぎ針",
         "マフラー",
+        "冬小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-seed-stitch-scarf-001",
+      "title": "かのこ編みのマフラー",
+      "author": "amilog公式",
+      "craft": "stick",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-seed-stitch-scarf-001.png",
+      "bundleUrl": "bundles/official-seed-stitch-scarf-001.amikko",
+      "tags": [
+        "棒針",
+        "マフラー",
+        "かのこ編み",
         "冬小物"
       ],
       "publishedAt": "2026-12-27"
@@ -1061,6 +1427,43 @@
       "tags": [
         "かぎ針",
         "モチーフ",
+        "クリスマス",
+        "オーナメント"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-soap-net-001",
+      "title": "ネット編みの石けん袋",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-soap-net-001.png",
+      "bundleUrl": "bundles/official-soap-net-001.amikko",
+      "tags": [
+        "かぎ針",
+        "バス・キッチン",
+        "ネット編み",
+        "小物"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-star-motif-001",
+      "title": "3段で編める星のモチーフ",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-star-motif-001.png",
+      "bundleUrl": "bundles/official-star-motif-001.amikko",
+      "tags": [
+        "かぎ針",
+        "モチーフ",
+        "星",
         "クリスマス",
         "オーナメント"
       ],
@@ -1185,6 +1588,25 @@
         "棒針",
         "クッション",
         "インテリア"
+      ],
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "official-triangle-garland-001",
+      "title": "三角のガーランド",
+      "author": "amilog公式",
+      "craft": "crochet",
+      "level": "L1",
+      "difficulty": "初級",
+      "price": 0,
+      "coverUrl": "covers/official-triangle-garland-001.png",
+      "bundleUrl": "bundles/official-triangle-garland-001.amikko",
+      "tags": [
+        "かぎ針",
+        "ガーランド",
+        "インテリア",
+        "クリスマス",
+        "誕生日"
       ],
       "publishedAt": "2026-12-27"
     },
